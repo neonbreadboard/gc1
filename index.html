@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GREEN//CLUB | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <span class="logo-icon">✳</span>
+            <h2>GREEN<span>//</span>CLUB</h2>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="navigation">
+
+            <p class="nav-heading">MENU</p>
+
+            <a href="#" class="nav-link active">
+                <span>⌂</span> Overview
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>♧</span> Members
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>▦</span> Events
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>♻</span> Activities
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>◷</span> Analytics
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- TOPBAR -->
+<header class="topbar">
+
+    <div class="live-date" id="liveDate"></div>
+    <div class="breadcrumb">
+        <span>Dashboard</span>
+        <span>/</span>
+        <strong>Overview</strong>
+    </div>
+
+    <div class="topbar-right">
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="text" placeholder="Search anything...">
+        </div>
+
+        <button class="notification">
+            ♧
+        </button>
+
+        <div class="profile">
+            <div class="profile-avatar">U</div>
+            <div class="profile-info">
+                <strong>Utkarsh</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </div>
+
+</header>
+
+        <!-- WELCOME SECTION -->
+<section class="welcome-section">
+
+    <div>
+        <p class="welcome-tag">OVERVIEW / 2026</p>
+        <h1>Welcome to Green Club! 🌱</h1>
+        <p>Your little actions create a greener tomorrow.</p>
+    </div>
+
+    <button class="report-btn">↓ Download Report</button>
+
+</section>
+
+<!-- ENVIRONMENTAL ANALYTICS -->
+
+<section class="analytics-section">
+
+    <!-- TREE PLANTATION CHART -->
+
+    <div class="analytics-card">
+
+        <div class="analytics-header">
+            <div>
+                <h3>Tree Plantation</h3>
+                <p>Monthly plantation performance</p>
+            </div>
+
+            <span class="chart-label">2026</span>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="plantationChart"></canvas>
+        </div>
+
+    </div>
+
+
+    <!-- ACTIVITY DISTRIBUTION -->
+
+    <div class="analytics-card">
+
+        <div class="analytics-header">
+            <div>
+                <h3>Activity Distribution</h3>
+                <p>Environmental initiatives breakdown</p>
+            </div>
+
+            <span class="chart-label">This year</span>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="activityChart"></canvas>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RECENT ACTIVITIES -->
+
+<section class="recent-activities">
+
+    <div class="section-heading">
+        <div>
+            <h3>Recent Activities</h3>
+            <p>Latest environmental initiatives</p>
+        </div>
+
+        <a href="#">View all →</a>
+    </div>
+
+    <div class="activity-list">
+
+        <div class="activity-item">
+
+            <div class="activity-icon plantation">🌱</div>
+
+            <div class="activity-details">
+                <h4>Campus Tree Plantation Drive</h4>
+                <p>Environmental Committee · 15 Dec 2026</p>
+            </div>
+
+            <span class="status completed">Completed</span>
+
+        </div>
+
+
+        <div class="activity-item">
+
+            <div class="activity-icon cleanup">♻️</div>
+
+            <div class="activity-details">
+                <h4>Campus Cleanliness Campaign</h4>
+                <p>Green Volunteers · 12 Dec 2026</p>
+            </div>
+
+            <span class="status completed">Completed</span>
+
+        </div>
+
+
+        <div class="activity-item">
+
+            <div class="activity-icon recycling">🌍</div>
+
+            <div class="activity-details">
+                <h4>Plastic Recycling Initiative</h4>
+                <p>Eco Awareness Team · 10 Dec 2026</p>
+            </div>
+
+            <span class="status ongoing">Ongoing</span>
+
+        </div>
+
+
+        <div class="activity-item">
+
+            <div class="activity-icon awareness">📢</div>
+
+            <div class="activity-details">
+                <h4>Environmental Awareness Week</h4>
+                <p>Green Club · 08 Dec 2026</p>
+            </div>
+
+            <span class="status completed">Completed</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS CARDS -->
+<section class="stats-grid">
+
+    <!-- MEMBERS -->
+    <div class="stat-card">
+        <div class="stat-top">
+            <span>Total Members</span>
+            <span class="stat-icon">♧</span>
+        </div>
+
+        <h2>128</h2>
+        <p class="stat-trend">↑ 12% <span>vs last month</span></p>
+    </div>
+
+
+    <!-- EVENTS -->
+    <div class="stat-card">
+        <div class="stat-top">
+            <span>Events Organized</span>
+            <span class="stat-icon">▦</span>
+        </div>
+
+        <h2>24</h2>
+        <p class="stat-trend">↑ 8% <span>vs last month</span></p>
+    </div>
+
+
+    <!-- TREES -->
+    <div class="stat-card">
+        <div class="stat-top">
+            <span>Trees Planted</span>
+            <span class="stat-icon">♣</span>
+        </div>
+
+        <h2>1,250</h2>
+        <p class="stat-trend">↑ 18% <span>vs last month</span></p>
+    </div>
+
+
+    <!-- WASTE -->
+    <div class="stat-card">
+        <div class="stat-top">
+            <span>Waste Collected</span>
+            <span class="stat-icon">♻</span>
+        </div>
+
+        <h2>840 <small>kg</small></h2>
+        <p class="stat-trend">↑ 15% <span>vs last month</span></p>
+    </div>
+
+</section>
+
+    </main>
+
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
